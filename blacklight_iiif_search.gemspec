@@ -25,7 +25,8 @@ Gem::Specification.new do |s|
   s.required_ruby_version = '>= 2.7'
 
   s.add_dependency 'rails', '>= 6.1', '< 9'
-  s.add_dependency 'blacklight', '~> 8.0'
+  # s.add_dependency 'blacklight', '~> 8.0'
+  spec.add_dependency 'blacklight', '>= 8.0', '< 10.0'
   s.add_dependency 'iiif-presentation'
 
   s.add_development_dependency 'rspec-rails', '>= 6.1', '< 9'
